@@ -61,23 +61,6 @@ export default [
     source: "https://github.com/Arttuaarnio/portfolio",
   },
   {
-    title: "MovieMania",
-    description: "Share and discover movies, powered by TMDB API.",
-    image: "/images/moviemania.png",
-    link: "/projects/moviemania",
-    tech: [
-      "React",
-      "Typescript",
-      "Java",
-      "Spring Boot",
-      "PostgreSQL",
-      "JWT",
-      "TMDB API",
-    ],
-    source: "https://github.com/arttuaarnio/moviemania",
-    website: "https://moviemania-weld.vercel.app",
-  },
-  {
     title: "Peg Solitaire Solver",
     description:
       "Solving a childhood game using a recursive backtracking algorithm.",
